@@ -35,7 +35,7 @@ Click on the **"Clone or download"** tab then select **"Download ZIP"**
 
 The mmhelper folder should then download. Once this is completed, simply unzip the folder and move it to your chosen location on your system (or keep it where it is!)
 
-You are now ready to run mmhelper either [using the Graphical user interface](Running the GUI) (**recommended for new users**) or [using the command line](Running-from-command-line) (**for advanced users**)
+You are now ready to run mmhelper either [using the Graphical user interface](Running the GUI) (**recommended for new users**) or [using the command line](Running-from-the-command-line) (**for advanced users**)
 
 ## Cloning the repository
 
@@ -48,6 +48,6 @@ Then in your terminal of choice, navigate to the location you want to download t
 
 `git clone <insert copied link here>`
 
-You are now ready to run mmhelper either [using the Graphical user interface](Running-the-GUI) (**recommended for new users**) or [using the command line](Running-from-command-line) (**for advanced users**)
+You are now ready to run mmhelper either [using the Graphical user interface](Running-the-GUI) (**recommended for new users**) or [using the command line](Running-from-the-command-line) (**for advanced users**)
 
 
