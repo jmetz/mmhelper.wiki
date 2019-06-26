@@ -24,7 +24,7 @@ Alternatively you can search under the start menu by simply typing "WinPython" o
 
 2. Once in the prompt/terminal enter: `pip install git+https://github.com/jmetz/mmhelper.git` and wait for MMhelper to download and install (this may take a couple minutes).
 
-3. Once installed, simply type `mmhelper` into the prompt/terminal and hit enter. The GUI should open and you are ready to go, just simply follow the [GUI instructions](Running the GUI)
+3. Once installed, simply type `mmhelper` into the prompt/terminal and hit enter. The GUI should open and you are ready to go, just simply follow the [GUI instructions](Running-the-GUI)
 
 ## Downloading the repository
 
@@ -35,7 +35,7 @@ Click on the **"Clone or download"** tab then select **"Download ZIP"**
 
 The mmhelper folder should then download. Once this is completed, simply unzip the folder and move it to your chosen location on your system (or keep it where it is!)
 
-You are now ready to run mmhelper either [using the Graphical user interface](Running the GUI) (**recommended for new users**) or [using the command line](Running from command line) (**for advanced users**)
+You are now ready to run mmhelper either [using the Graphical user interface](Running the GUI) (**recommended for new users**) or [using the command line](Running-from-command-line) (**for advanced users**)
 
 ## Cloning the repository
 
@@ -48,7 +48,7 @@ Then in your terminal of choice, navigate to the location you want to download t
 
 `git clone <insert copied link here>`
 
-You are now ready to run mmhelper either [using the Graphical user interface](Running the GUI) (**recommended for new users**) or [using the command line](Running from command line) (**for advanced users**)
+You are now ready to run mmhelper either [using the Graphical user interface](Running-the-GUI) (**recommended for new users**) or [using the command line](Running-from-command-line) (**for advanced users**)
 
 # Contents
 
