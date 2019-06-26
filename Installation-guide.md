@@ -50,6 +50,4 @@ Then in your terminal of choice, navigate to the location you want to download t
 
 You are now ready to run mmhelper either [using the Graphical user interface](Running-the-GUI) (**recommended for new users**) or [using the command line](Running-from-command-line) (**for advanced users**)
 
-# Contents
 
-[[_TOC_]]
