@@ -18,7 +18,7 @@ Momanalysis can be installed in multiple ways:
 This is probably the easiest way of downloading and running mmhelper.
 1.  Once you have downloaded python, for Linux or Mac users, simply open terminal. For Windows users, find the folder and open the command prompt, for example using WinPython:
 
-![image](uploads/a11b69546c74a36d33e72f845f123cef/image.png)
+![image](https://github.com/jmetz/mmhelper/blob/master/docs/Wiki_images/CommandPrompt.png)
 
 Alternatively you can search under the start menu by simply typing "WinPython" or "Anaconda" and their respective command prompts should be visible. N.B. these are different from the main windows "Command prompt".
 
