@@ -31,7 +31,7 @@ Alternatively you can search under the start menu by simply typing "WinPython" o
 Visit the online [github repository](https://github.com/jmetz/mmhelper)
 
 Click on the **"Clone or download"** tab then select **"Download ZIP"**
-![image](uploads/3737084f0f90adadec031a8e2b30e32f/image.png)
+![image](https://github.com/jmetz/mmhelper/blob/master/docs/Wiki_images/download_image.png)
 
 The mmhelper folder should then download. Once this is completed, simply unzip the folder and move it to your chosen location on your system (or keep it where it is!)
 
@@ -42,7 +42,7 @@ You are now ready to run mmhelper either [using the Graphical user interface](Ru
 Visit the online [github repository](https://github.com/jmetz/mmhelper)
 
 Click on the **"Clone or download"** tab then copy the URL link provided:
-![image](uploads/1717821c48f2dacc7c630fc0e88d9701/image.png)
+![image](https://github.com/jmetz/mmhelper/blob/master/docs/Wiki_images/cloning_image.png)
 
 Then in your terminal of choice, navigate to the location you want to download the file and simply type:
 
