@@ -52,4 +52,4 @@ You are now ready to run mmhelper either [using the Graphical user interface](Ru
 
 # Contents
 
-_TOC_
+[[_TOC_]]
