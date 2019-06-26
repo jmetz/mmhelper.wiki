@@ -5,7 +5,7 @@ If you already have the GUI running, then skip ahead to the "Using the GUI" sect
 ## Windows
 The simplest way to run mmhelper is by navigating to the mmhelper folder in your file explorer window and clicking on the windows bath file entitled **"run"**:
 
-![image](https://git.exeter.ac.uk/jm544/momanalysis/wikis/uploads/a11b69546c74a36d33e72f845f123cef/image.png)
+![image](https://github.com/jmetz/mmhelper/blob/master/docs/Wiki_images/run_image.png)
 
 ## Mac
 
@@ -17,7 +17,7 @@ The simplest way to run mmhelper is by navigating to the mmhelper folder in your
 
 Once the GUI is up and running it should look like this:
 
-![image](uploads/fa3f623deb15beed790d6143e1166e23/image.png)
+![image](https://github.com/jmetz/mmhelper/blob/master/docs/Wiki_images/gui.png)
 
 # Running mmhelper
 
