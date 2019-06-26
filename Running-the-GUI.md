@@ -61,7 +61,3 @@ You also have the  option of specifying where you want the output of the analysi
 Once the analysis has finished you can simply click on the button "open results folder" to find your results.
 For more information on [understanding results then click here](Results)
 
-# Contents
-
-[[_TOC_]]
-
