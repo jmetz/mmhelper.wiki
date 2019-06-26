@@ -6,7 +6,7 @@ MMHelper provides an automated framework to detect, track, and analyse bacteria 
 
 # Installation Guide
 
-There are multiple options for [installing MMHelper](Installation guide). Follow our easy to use installation guide by clicking [here](Installation guide)
+There are multiple options for [installing MMHelper](Installation-guide). Follow our easy to use installation guide by clicking [here](Installation-guide)
 
 # Running MMHelper
 
