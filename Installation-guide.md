@@ -24,7 +24,7 @@ Alternatively you can search under the start menu by simply typing "WinPython" o
 
 2. Once in the prompt/terminal enter: `pip install git+https://github.com/jmetz/mmhelper.git` and wait for MMhelper to download and install (this may take a couple minutes).
 
-3. Once installed, simply type `mmhelper` into the prompt/terminal and hit enter. The GUI should open and you are ready to go, just simply follow the [GUI instructions](Running-the-GUI)
+3. Once installed, simply type `python -m mmhelper.gui` into the prompt/terminal and hit enter. The GUI should open and you are ready to go, just simply follow the [GUI instructions](Running-the-GUI)
 
 ## Downloading the repository
 
